@@ -8,7 +8,7 @@
 # Welcome, I am Qing Shi (石青).
 <span class='anchor' id='about-me'></span>
 <!-- , under the supervision of <a href="https://www.mingmingfan.com/">Prof. Mingming Fan</a> -->
-I am an incoming Ph.D. student at The Hong Kong University of Science and Technology (Guangzhou) and a member of the [Augmenting People via Empowering X (APEX) Group](https://apex-hci.com/), supervised by Prof. [Mingming Fan](https://www.mingmingfan.com/) and Prof. Tai-Kai Ng.
+I am a Ph.D. student at The Hong Kong University of Science and Technology (Guangzhou) and a member of the [Augmenting People via Empowering X (APEX) Group](https://apex-hci.com/), supervised by Prof. [Mingming Fan](https://www.mingmingfan.com/) and Prof. Tai-Kai Ng.
 
 Previously, I obtained my M.Phil. degree from The Hong Kong University of Science and Technology (Guangzhou), where I was supervised by Prof. [Mingming Fan](https://www.mingmingfan.com/) and Prof. Weikai Yang.
 I received my B.Eng. degree from Zhejiang University of Finance and Economics under the supervision of Prof. <a href="http://zhgzhou.hdvis.net/">Zhiguang Zhou</a> and Prof. Yuhua Liu.
